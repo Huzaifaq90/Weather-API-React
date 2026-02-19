@@ -1,0 +1,10 @@
+.card{
+  background-color: goldenrod;
+  padding: 30px;
+  width: 600px;
+  height: 350px;
+  font-size: 25px;
+  border: 2px solid black;
+  border-radius: 30px;
+  text-align: center;
+}
